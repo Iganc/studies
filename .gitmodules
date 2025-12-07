@@ -1,0 +1,24 @@
+[submodule "projects-from-studies/Algorytmy-Numeryczne"]
+	path = projects-from-studies/Algorytmy-Numeryczne
+	url = https://github.com/Iganc/Algorytmy-Numeryczne
+[submodule "projects-from-studies/AplikacjeBazodanowe"]
+	path = projects-from-studies/AplikacjeBazodanowe
+	url = https://github.com/Iganc/AplikacjeBazodanowe
+[submodule "projects-from-studies/Podstawy-uczenia-maszynowego"]
+	path = projects-from-studies/Podstawy-uczenia-maszynowego
+	url = https://github.com/Iganc/Podstawy-uczenia-maszynowego
+[submodule "projects-from-studies/Scientific-Calculator"]
+	path = projects-from-studies/Scientific-Calculator
+	url = https://github.com/Iganc/Scientific-Calculator
+[submodule "projects-from-studies/Cart"]
+	path = projects-from-studies/Cart
+	url = https://github.com/Iganc/Cart
+[submodule "projects-from-studies/monty-hall"]
+	path = projects-from-studies/monty-hall
+	url = https://github.com/Iganc/monty-hall
+[submodule "projects-from-studies/begin3"]
+	path = projects-from-studies/begin3
+	url = https://github.com/Iganc/begin3
+[submodule "projects-from-studies/Ekologia"]
+	path = projects-from-studies/Ekologia
+	url = https://github.com/Iganc/Ekologia
