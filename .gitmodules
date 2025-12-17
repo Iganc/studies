@@ -22,3 +22,6 @@
 [submodule "projects-from-studies/Ekologia"]
 	path = projects-from-studies/Ekologia
 	url = https://github.com/Iganc/Ekologia
+[submodule "Optymalizacja-Kombinatoryczna"]
+	path = Optymalizacja-Kombinatoryczna
+	url = git@github.com:Iganc/Optymalizacja-Kombinatoryczna.git
